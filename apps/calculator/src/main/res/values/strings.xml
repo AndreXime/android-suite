@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculadora</string>
+    <string name="mode_basic">Básica</string>
+    <string name="mode_scientific">Científica</string>
+</resources>
