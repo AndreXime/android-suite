@@ -1,0 +1,4 @@
+-keep class com.yausername.** { *; }
+-keep class org.apache.commons.compress.** { *; }
+-dontwarn com.yausername.**
+-dontwarn org.tukaani.xz.**
