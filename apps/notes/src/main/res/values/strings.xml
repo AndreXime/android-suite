@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notas</string>
+    <string name="notes_title">Minhas notas</string>
+    <string name="empty_state">Nenhuma nota ainda</string>
+    <string name="untitled">Sem título</string>
+    <string name="new_note">Nova nota</string>
+    <string name="note_title">Título</string>
+    <string name="note_body">Nota</string>
+    <string name="delete_note">Apagar</string>
+    <string name="delete_confirm">Apagar esta nota?</string>
+    <string name="cancel">Cancelar</string>
+    <string name="back">Voltar</string>
+</resources>
