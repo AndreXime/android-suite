@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Galeria</string>
+    <string name="all_albums">Tudo</string>
+    <string name="empty">Nenhuma foto ou vídeo.</string>
+    <string name="media_needed">Permita acesso às fotos e vídeos.</string>
+    <string name="allow_media">Permitir acesso</string>
+    <string name="open_settings">Abrir ajustes</string>
+    <string name="share">Compartilhar</string>
+    <string name="delete">Excluir</string>
+    <string name="delete_confirm">Excluir este item?</string>
+    <string name="cancel">Cancelar</string>
+    <string name="video">Vídeo</string>
+    <string name="back">Voltar</string>
+    <string name="play">Reproduzir</string>
+    <string name="pause">Pausar</string>
+    <string name="rewind_10">Voltar 10 segundos</string>
+    <string name="forward_10">Avançar 10 segundos</string>
+</resources>
