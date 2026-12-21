@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calendário</string>
+    <string name="weekday_sunday">D</string>
+    <string name="weekday_monday">S</string>
+    <string name="weekday_tuesday">T</string>
+    <string name="weekday_wednesday">Q</string>
+    <string name="weekday_thursday">Q</string>
+    <string name="weekday_friday">S</string>
+    <string name="weekday_saturday">S</string>
+    <string name="holidays_failed">Os feriados não carregaram.</string>
+    <string name="add_event">Adicionar evento</string>
+    <string name="event_title">Título</string>
+    <string name="event_time">Horário</string>
+    <string name="all_day">Dia inteiro</string>
+    <string name="save">Salvar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete_event">Excluir evento</string>
+</resources>
