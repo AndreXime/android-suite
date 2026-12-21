@@ -16,4 +16,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "android-suite"
 
-include(":core:design :apps:calendar")
+include(":core:design :apps:calendar :apps:clock")
