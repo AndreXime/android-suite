@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arquivos</string>
+    <string name="storage_needed">Para ver as pastas do aparelho, permita o acesso a todos os arquivos.</string>
+    <string name="allow_storage">Permitir acesso</string>
+    <string name="storage_root">Armazenamento</string>
+    <string name="folder_download">Download</string>
+    <string name="folder_documents">Documentos</string>
+    <string name="folder_dcim">Câmera</string>
+    <string name="folder_pictures">Imagens</string>
+    <string name="empty_folder">Esta pasta está vazia.</string>
+    <string name="new_folder">Nova pasta</string>
+    <string name="folder_name">Nome da pasta</string>
+    <string name="rename">Renomear</string>
+    <string name="new_name">Novo nome</string>
+    <string name="copy">Copiar</string>
+    <string name="cut">Recortar</string>
+    <string name="paste">Colar</string>
+    <string name="delete">Apagar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="delete_title">Apagar %1$s?</string>
+    <string name="delete_many">Apagar %1$d itens?</string>
+    <plurals name="selected_count">
+        <item quantity="one">%1$d selecionado</item>
+        <item quantity="other">%1$d selecionados</item>
+    </plurals>
+    <string name="back">Voltar</string>
+    <string name="folder">Pasta</string>
+    <string name="action_failed">Não foi possível concluir.</string>
+    <string name="more">Mais</string>
+    <string name="settings">Configurações</string>
+    <string name="show_hidden">Mostrar arquivos ocultos</string>
+    <string name="sort_by">Ordenar por</string>
+    <string name="sort_name">Nome</string>
+    <string name="sort_date">Data</string>
+    <string name="sort_size">Tamanho</string>
+    <string name="sort_order">Ordem</string>
+    <string name="sort_ascending">Crescente</string>
+    <string name="sort_descending">Decrescente</string>
+    <string name="folders_first">Pastas primeiro</string>
+    <string name="close_settings">Fechar configurações</string>
+</resources>
